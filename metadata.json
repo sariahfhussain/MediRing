@@ -1,0 +1,6 @@
+{
+  "name": "MedRing",
+  "description": "A smart emergency medical identification system using QR-enabled wearable rings for instant health data access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
